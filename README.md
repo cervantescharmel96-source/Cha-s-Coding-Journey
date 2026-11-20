@@ -1,3 +1,4 @@
+# HI, PARE!!
 # Hi, I'm Cha 🎀💖
 BSIT Student | Still Learning, Still Growing
  
