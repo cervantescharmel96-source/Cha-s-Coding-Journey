@@ -1,5 +1,5 @@
-# HI, PARE!!
-# Hi, I'm Cha 🎀💖
+# Hi, Ma'am Marsha!!
+# I'm Cha Pare 🎀💖
 BSIT Student | Still Learning, Still Growing
  
 # "Everyone starts somewhere. I'm just starting mine."
