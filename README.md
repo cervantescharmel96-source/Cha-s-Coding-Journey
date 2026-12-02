@@ -73,7 +73,4 @@ Slow progress is still progress. Learning something new every day.
  
 🎀💖🌸🦋🎀💖🌸🦋🎀💖🌸🦋🎀
  
-</div>
- 
----
-has context menu
+</div
