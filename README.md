@@ -6,33 +6,89 @@
  
 </div>
  
-# <span style="color:#4facfe">Hi,</span> <span style="color:#ff69b4">Ma'am</span> <span style="color:#6a8dff">Marsha!!</span>
-# <span style="color:#ff9a9e">I'm</span> <span style="color:#4facfe">Cha</span> <span style="color:#c084fc">Pare</span> 🎀💖
-<span style="color:#4facfe">**BSIT Student**</span> | <span style="color:#ff69b4">*Still Learning,*</span> <span style="color:#6a8dff">*Still Growing*</span>
-# <span style="color:#ff69b4">"</span><span style="color:#4facfe">Everyone</span> <span style="color:#c084fc">starts</span> <span style="color:#00f2fe">somewhere.</span> <span style="color:#ff9a9e">I'm</span> <span style="color:#4facfe">just</span> <span style="color:#ff69b4">starting</span> <span style="color:#6a8dff">mine.</span><span style="color:#ff69b4">"</span>
+# Hi, Ma'am Marsha!!
+# I'm Cha Pare 🎀💖
+**BSIT Student | Still Learning, Still Growing**
+# "Everyone starts somewhere. I'm just starting mine."
  
 ---
-# 🎀 <span style="color:#ff69b4">WHO AM I</span> 🎀
+# 🎀 WHO AM I 🎀
  
-💖 <span style="color:#4facfe">**I'm**</span> <span style="color:#ff69b4">a</span> <span style="color:#6a8dff">**BSIT**</span> <span style="color:#00f2fe">*student*</span> <span style="color:#ff9a9e">who</span> <span style="color:#c084fc">is</span> <span style="color:#4facfe">still</span> <span style="color:#ff69b4">at</span> <span style="color:#6a8dff">the</span> <span style="color:#00f2fe">beginning</span> <span style="color:#ff9a9e">of</span> <span style="color:#c084fc">my</span> <span style="color:#4facfe">journey</span> <span style="color:#ff69b4">in</span> <span style="color:#6a8dff">IT,</span> <span style="color:#00f2fe">and</span> <span style="color:#ff9a9e">I'm</span> <span style="color:#c084fc">doing</span> <span style="color:#4facfe">my</span> <span style="color:#ff69b4">best</span> <span style="color:#6a8dff">to</span> <span style="color:#00f2fe">learn</span> <span style="color:#ff9a9e">step</span> <span style="color:#c084fc">by</span> <span style="color:#4facfe">step.</span>
+💖 **BSIT student**
+> I'm a BSIT student who is still at the beginning of my journey in IT, and I'm doing my best to learn step by step.
  
-🌸 <span style="color:#ff69b4">*I'm*</span> <span style="color:#4facfe">still</span> <span style="color:#c084fc">a</span> <span style="color:#00f2fe">**super**</span> <span style="color:#ff9a9e">beginner</span> <span style="color:#6a8dff">in</span> <span style="color:#4facfe">programming,</span> <span style="color:#ff69b4">so</span> <span style="color:#c084fc">there</span> <span style="color:#00f2fe">are</span> <span style="color:#ff9a9e">a</span> <span style="color:#6a8dff">lot</span> <span style="color:#4facfe">of</span> <span style="color:#ff69b4">things</span> <span style="color:#c084fc">that</span> <span style="color:#00f2fe">I</span> <span style="color:#ff9a9e">don't</span> <span style="color:#6a8dff">know</span> <span style="color:#4facfe">yet,</span> <span style="color:#ff69b4">but</span> <span style="color:#c084fc">I'm</span> <span style="color:#00f2fe">willing</span> <span style="color:#ff9a9e">to</span> <span style="color:#6a8dff">learn</span> <span style="color:#4facfe">them</span> <span style="color:#ff69b4">one</span> <span style="color:#c084fc">by</span> <span style="color:#00f2fe">one.</span>
+🌸 **Still a super beginner in programming**
+> I'm still a super beginner in programming, so there are a lot of things that I don't know yet, but I'm willing to learn them one by one.
  
-📖 <span style="color:#4facfe">I'm</span> <span style="color:#ff69b4">**learning**</span> <span style="color:#6a8dff">from</span> <span style="color:#00f2fe">the</span> <span style="color:#ff9a9e">*basics,*</span> <span style="color:#c084fc">because</span> <span style="color:#4facfe">I</span> <span style="color:#ff69b4">believe</span> <span style="color:#6a8dff">that</span> <span style="color:#00f2fe">if</span> <span style="color:#ff9a9e">I</span> <span style="color:#c084fc">understand</span> <span style="color:#4facfe">the</span> <span style="color:#ff69b4">basics</span> <span style="color:#6a8dff">well,</span> <span style="color:#00f2fe">it</span> <span style="color:#ff9a9e">will</span> <span style="color:#c084fc">be</span> <span style="color:#4facfe">easier</span> <span style="color:#ff69b4">for</span> <span style="color:#6a8dff">me</span> <span style="color:#00f2fe">to</span> <span style="color:#ff9a9e">learn</span> <span style="color:#c084fc">the</span> <span style="color:#4facfe">harder</span> <span style="color:#ff69b4">lessons</span> <span style="color:#6a8dff">later.</span>
+📖 **Learning from the basics**
+> I'm learning from the basics, because I believe that if I understand the basics well, it will be easier for me to learn the harder lessons later.
  
-💻 <span style="color:#6a8dff">*I'm*</span> <span style="color:#4facfe">practicing</span> <span style="color:#ff69b4">**little**</span> <span style="color:#c084fc">by</span> <span style="color:#00f2fe">little,</span> <span style="color:#ff9a9e">even</span> <span style="color:#6a8dff">if</span> <span style="color:#4facfe">it's</span> <span style="color:#ff69b4">just</span> <span style="color:#c084fc">small</span> <span style="color:#00f2fe">progress</span> <span style="color:#ff9a9e">each</span> <span style="color:#6a8dff">day,</span> <span style="color:#4facfe">because</span> <span style="color:#ff69b4">I</span> <span style="color:#c084fc">know</span> <span style="color:#00f2fe">that</span> <span style="color:#ff9a9e">every</span> <span style="color:#6a8dff">practice</span> <span style="color:#4facfe">helps</span> <span style="color:#ff69b4">me</span> <span style="color:#c084fc">improve.</span>
+💻 **Practicing little by little**
+> I'm practicing little by little, even if it's just small progress each day, because I know that every practice helps me improve.
  
-✨ <span style="color:#ff9a9e">I'm</span> <span style="color:#4facfe">**dreaming**</span> <span style="color:#ff69b4">of</span> <span style="color:#6a8dff">becoming</span> <span style="color:#00f2fe">an</span> <span style="color:#c084fc">*IT*</span> <span style="color:#4facfe">professional</span> <span style="color:#ff69b4">someday,</span> <span style="color:#6a8dff">and</span> <span style="color:#00f2fe">I'm</span> <span style="color:#ff9a9e">hoping</span> <span style="color:#c084fc">that</span> <span style="color:#4facfe">all</span> <span style="color:#ff69b4">my</span> <span style="color:#6a8dff">hard</span> <span style="color:#00f2fe">work</span> <span style="color:#ff9a9e">now</span> <span style="color:#c084fc">will</span> <span style="color:#4facfe">help</span> <span style="color:#ff69b4">me</span> <span style="color:#6a8dff">reach</span> <span style="color:#00f2fe">that</span> <span style="color:#ff9a9e">dream</span> <span style="color:#c084fc">in</span> <span style="color:#4facfe">the</span> <span style="color:#ff69b4">future.</span>
+✨ **Dreaming of becoming an IT professional someday**
+> I'm dreaming of becoming an IT professional someday, and I'm hoping that all my hard work now will help me reach that dream in the future.
  
 ---
-# 💖 <span style="color:#4facfe">WHAT I AM STUDYING</span> 💖
-<span style="color:#4facfe">*I'm*</span> <span style="color:#ff69b4">not</span> <span style="color:#6a8dff">very</span> <span style="color:#00f2fe">good</span> <span style="color:#ff9a9e">yet,</span> <span style="color:#c084fc">but</span> <span style="color:#4facfe">I'm</span> <span style="color:#ff69b4">learning:</span>
+# 💖 WHAT I AM STUDYING 💖
+**I'm not very good yet, but I'm learning:**
  
-🐍 <span style="color:#FFD43B">**Python**</span> — <span style="color:#4facfe">I'm</span> <span style="color:#ff69b4">still</span> <span style="color:#6a8dff">practicing</span> <span style="color:#00f2fe">just</span> <span style="color:#ff9a9e">the</span> <span style="color:#c084fc">basics,</span> <span style="color:#4facfe">and</span> <span style="color:#ff69b4">I'm</span> <span style="color:#6a8dff">learning</span> <span style="color:#00f2fe">it</span> <span style="color:#ff9a9e">little</span> <span style="color:#c084fc">by</span> <span style="color:#4facfe">little</span> <span style="color:#ff69b4">every</span> <span style="color:#6a8dff">day.</span>
+🐍 **Python - Just the basics - still practicing**
+> I'm still practicing just the basics, and I'm learning it little by little every day.
  
-☕ <span style="color:#ED8B00">**Java**</span> — <span style="color:#4facfe">I'm</span> <span style="color:#ff69b4">still</span> <span style="color:#6a8dff">learning</span> <span style="color:#00f2fe">just</span> <span style="color:#ff9a9e">the</span> <span style="color:#c084fc">basics</span> <span style="color:#4facfe">from</span> <span style="color:#ff69b4">our</span> <span style="color:#6a8dff">school</span> <span style="color:#00f2fe">lessons,</span> <span style="color:#ff9a9e">and</span> <span style="color:#c084fc">I'm</span> <span style="color:#4facfe">trying</span> <span style="color:#ff69b4">my</span> <span style="color:#6a8dff">best</span> <span style="color:#00f2fe">to</span> <span style="color:#ff9a9e">understand</span> <span style="color:#c084fc">it.</span>
+☕ **Java - Just the basics - school lessons**
+> I'm still learning just the basics from our school lessons, and I'm trying my best to understand it.
  
-🧡 <span style="color:#E34F26">**HTML**</span> — <span style="color:#4facfe">I</span> <span style="color:#ff69b4">haven't</span> <span style="color:#6a8dff">started</span> <span style="color:#00f2fe">yet,</span> <span style="color:#ff9a9e">but</span> <span style="color:#c084fc">I</span> <span style="color:#4facfe">really</span> <span style="color:#ff69b4">want</span> <span style="color:#6a8dff">to</span> <span style="color:#00f2fe">learn</span> <span style="color:#ff9a9e">it</span> <span style="color:#c084fc">because</span> <span style="color:#4facfe">I</span> <span style="color:#ff69b4">know</span> <span style="color:#6a8dff">it's</span> <span style="color:#00f2fe">important</span> <span style="color:#ff9a9e">for</span> <span style="color:#c084fc">making</span> <span style="color:#4facfe">websites.</span>
+🧡 **HTML - Not started yet, want to learn**
+> I haven't started yet, but I really want to learn it because I know it's important for making websites.
  
-💙 <span style="color:#1572B6">**CSS**</span> — <span style="color:#4facfe">I</span> <span style="color:#ff69b4">haven't</span> <span style="color:#6a8dff">started</span> <span style="color:#00f2fe">yet,</span> <span style="color:#ff9a9e">but</span> <span style="color:#c084fc">I'm</span> <span style="color:#4facfe">excited</span> <span style="color:#ff69b4">to</span> <span style="color:#6a8dff">learn</span> <span style="color:#00f2fe">how</span> <span style="color:#ff9a9e">to</span> <span style="color:#c084fc">design</span> <span style="color:#4facfe">and</span> <span style="color:#ff69b4">make</span> <span style="color:#6a8dff">websites</span> <span style="color:#00f2fe">look</span> <span style="color:#ff9a9e
+💙 **CSS - Not started yet**
+> I haven't started yet, but I'm excited to learn how to design and make websites look beautiful.
  
+💛 **JavaScript - For later**
+> I will learn this for later, once I get more comfortable with the basics first.
+ 
+**Slow progress is still progress. Learning something new every day.**
+ 
+<div align="center">
+ 
+[Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)
+[Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+[HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+[CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+[JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+ 
+🌸💙🌸
+ 
+</div>
+ 
+---
+# 🎀 WHAT I WANT TO ACHIEVE 🎀
+- Understand the basics better
+- Not be afraid of errors
+- Finish even just a small project
+- Learn HTML and CSS
+- Become confident in coding
+ 
+---
+# 💖 WHAT IS IN HERE 💖
+This is where I put my school activities, practice exercises, and what I'm learning. It's not perfect yet, but you can see my improvement here over time.
+ 
+**Thank you for checking out my profile!** 💖🎀✨
+**Beginner today, better tomorrow.**
+ 
+<div align="center">
+ 
+### 🌸 My School Activities 🌸
+ 
+</div>
+ 
+- [Midterm lab Task #1](Link dito)
+ 
+<div align="center">
+ 
+🌸💙🌸💙🌸💙🌸💙🌸
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=150§ion=footer&text=Thank%20you%20for%20visiting!%20🌸&fontSize=30&fontColor=ffffff" />
+ 
+</div>
