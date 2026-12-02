@@ -1,20 +1,26 @@
+
 <div align="center">
  
-[pink divider](https://capsule-render.vercel.app/api?type=waving&color=ff9a9e&height=120§ion=header&text=Welcome!&fontSize=40&fontColor=ffffff)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=250§ion=header&text=Hi,%20Ma'am%20Marsha!!&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=I'm%20Cha%20Pare%20🌸%20BSIT%20Student&descSize=22&descAlignY=55" />
  
-[sticker](https://img.shields.io/badge/BSIT-Student-FF69B4?style=for-the-badge&logo=heart&logoColor=white)
-[sticker2](https://img.shields.io/badge/Still-Learning-FFB6C1?style=for-the-badge&logo=sparkles&logoColor=white)
-[sticker3](https://img.shields.io/badge/Still-Growing-C084FC?style=for-the-badge&logo=star&logoColor=white)
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
  
-🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸
+[BSIT](https://img.shields.io/badge/BSIT-Student-4facfe?style=for-the-badge&logo=heart&logoColor=white)
+[Learning](https://img.shields.io/badge/Still-Learning-00f2fe?style=for-the-badge&logo=sparkles&logoColor=white)
+[Growing](https://img.shields.io/badge/Still-Growing-6a8dff?style=for-the-badge&logo=star&logoColor=white)
+[Beginner](https://img.shields.io/badge/Beginner-Today-89CFF0?style=for-the-badge&logo=flower&logoColor=white)
+[Better](https://img.shields.io/badge/Better-Tomorrow-4facfe?style=for-the-badge&logo=star&logoColor=white)
+[Flowers](https://img.shields.io/badge/Flowers-Everywhere-FFB6D9?style=for-the-badge&logo=leaf&logoColor=white)
  
-<img src="https://media.tenor.com/8eR2R8Xb1XkAAAAi/hello-kitty.gif" width="100" />
-<img src="https://media.tenor.com/2d2lL7j6aKkAAAAi/my-melody.gif" width="100" />
-<img src="https://media.tenor.com/9vK9S2Z7lWgAAAAi/sanrio.gif" width="100" />
-<img src="https://media.tenor.com/1s0bG5d8j5kAAAAi/cinnamoroll.gif" width="100" />
-<img src="https://media.tenor.com/uQ6b8v3l2t8AAAAi/kuromi.gif" width="100" />
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺
+🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
  
-💖✨🌸💖✨🌸💖✨🌸💖✨🌸💖
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4facfe,100:00f2fe&height=90§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:00f2fe,100:4facfe&height=90§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,100:4facfe&height=90§ion=header" />
  
 </div>
  
@@ -25,13 +31,15 @@ BSIT Student | Still Learning, Still Growing
  
 <div align="center">
  
-🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
  
-<img src="https://media.giphy.com/media/3o7abKhOpu0NwenH3O/giphy.gif" width="130" />
-<img src="https://media.giphy.com/media/l0MYt5jPR6QX5pnqM/giphy.gif" width="130" />
-<img src="https://media.giphy.com/media/26BRv0ThflsHCqDrG/giphy.gif" width="130" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4facfe,100:00f2fe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:00f2fe,100:4facfe&height=80§ion=header" />
  
-🎀💖🌸🎀💖🌸🎀💖🌸🎀💖🌸🎀
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
  
 </div>
  
@@ -45,12 +53,17 @@ BSIT Student | Still Learning, Still Growing
  
 <div align="center">
  
-<img src="https://media.tenor.com/3yCq2v4f9zMAAAAj/cat-cute.gif" width="110" />
-<img src="https://media.tenor.com/8vQ9z5l2t8AAAAi/bear-cute.gif" width="110" />
-<img src="https://media.tenor.com/5eK9S2Z7lWgAAAAi/pompompurin.gif" width="110" />
-<img src="https://media.tenor.com/7vK9S2Z7lWgAAAAi/pochacco.gif" width="110" />
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
  
-💖🌸🎀💖🌸🎀💖🌸🎀💖🌸🎀💖🌸🎀💖
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4facfe,100:00f2fe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f2fe,100:89CFF0&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:89CFF0,100:4facfe&height=80§ion=header" />
+ 
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
+🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
  
 </div>
  
@@ -71,13 +84,19 @@ Slow progress is still progress. Learning something new every day.
 [HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 [CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 [JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[Blue](https://img.shields.io/badge/Blue-Wave-4facfe?style=for-the-badge&logo=ocean&logoColor=white)
+[Flowers](https://img.shields.io/badge/Flowers-Blue-00f2fe?style=for-the-badge&logo=flower&logoColor=white)
  
-<img src="https://media.giphy.com/media/KAq5w47R9rmTuvWOWa/giphy.gif" width="110" />
-<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="110" />
-<img src="https://media.giphy.com/media/3o7TKr3nzbh5WgCFxe/giphy.gif" width="110" />
-<img src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif" width="110" />
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
  
-✨🌸🎀✨🌸🎀✨🌸🎀✨🌸🎀✨🌸🎀✨
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4facfe,100:00f2fe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:00f2fe,100:4facfe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:89CFF0&height=80§ion=header" />
+ 
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻🌺🌹🌷🌸💐🌼🌻
  
 </div>
  
@@ -91,12 +110,16 @@ Slow progress is still progress. Learning something new every day.
  
 <div align="center">
  
-<img src="https://media.tenor.com/0x7e8b9c2d1eAAAAi/star-cute.gif" width="110" />
-<img src="https://media.tenor.com/9vK9S2Z7lWgAAAAi/rainbow.gif" width="110" />
-<img src="https://media.tenor.com/1s0bG5d8j5kAAAAi/heart.gif" width="110" />
-<img src="https://media.tenor.com/4eK9S2Z7lWgAAAAi/bow.gif" width="110" />
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
  
-🎀💖🌸🦋🎀💖🌸🦋🎀💖🌸🦋🎀💖🌸🦋🎀
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:4facfe,100:00f2fe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:00f2fe,100:4facfe&height=80§ion=header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:89CFF0,100:00f2fe&height=80§ion=header" />
+ 
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
  
 </div>
  
@@ -108,11 +131,10 @@ Beginner today, better tomorrow.
  
 <div align="center">
  
-### 📂✨ My School Activities ✨📂
+### 🌸💙🌷💙🌸 My School Activities 🌸💙🌷💙🌸
  
-<img src="https://media.giphy.com/media/3o7abBphHZbM0mWCxG/giphy.gif" width="120" />
-<img src="https://media.giphy.com/media/26BRuo6sLetdllPAQ/giphy.gif" width="120" />
-<img src="https://media.giphy.com/media/l0MYB8Ory7Hqefo9a/giphy.gif" width="120" />
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
  
 </div>
  
@@ -120,15 +142,7 @@ Beginner today, better tomorrow.
  
 <div align="center">
  
-🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸🎀💖🦋🌸
- 
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="180" />
-<img src="https://media.tenor.com/8eR2R8Xb1XkAAAAi/hello-kitty.gif" width="130" />
-<img src="https://media.tenor.com/2d2lL7j6aKkAAAAi/my-melody.gif" width="130" />
- 
-🎀💖🌸🎀💖🌸🎀💖🌸🎀💖🌸🎀💖🌸🎀
- 
-[pink footer](https://capsule-render.vercel.app/api?type=waving&color=ff9a9e&height=120§ion=footer&text=Thank%20you%20for%20visiting!&fontSize=30&fontColor=ffffff)
- 
-</div>
+🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻🌼💐🌸🌷🌹🌺🌻
+💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙
+🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸💙🌸
  
