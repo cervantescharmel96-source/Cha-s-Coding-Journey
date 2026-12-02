@@ -22,14 +22,13 @@ BSIT Student | Still Learning, Still Growing
 ---
 # 💖 What I Am Studying 💖
 I'm not very good yet, but I'm learning:
-🐍 Python - Just the basics - still practicing
-☕ Java - Just the basics - school lessons
-🧡 HTML - Not started yet, want to learn
-💙 CSS - Not started yet
-💛 JavaScript - For later
-Slow progress is still progress. Learning something new every day.
  
-<div align="center">
+🐍 Python — I'm still practicing just the basics, and I'm learning it little by little every day.
  
-[Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge
-has context menu
+☕ Java — I'm still learning just the basics from our school lessons, and I'm trying my best to understand it.
+ 
+🧡 HTML — I haven't started yet, but I really want to learn it because I know it's important for making websites.
+ 
+💙 CSS — I haven't started yet, but I'm excited to learn how to design and make websites look beautiful.
+ 
+💛 Java
