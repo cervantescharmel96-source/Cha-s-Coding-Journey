@@ -100,8 +100,9 @@ This is where I put my school activities, practice exercises, and what I'm learn
 ### 🌸 My School Activities 🌸
  
 </div>
- 
-- [Midterm lab Task #1](Link dito)
+
+# Midterm lab Task #1
+- 
  
 <div align="center">
  
